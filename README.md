@@ -150,7 +150,7 @@ The right passage is usually found but often not first. By type, hit@5 was 0.79 
 
 ### Were the answers good?
 
-Scored with Ragas, using a judge model ([judge model name]). Each metric was run once, one question at a time, because Ragas's built-in parallel runner stalled on my machine.
+Scored with Ragas, using a judge model. Each metric was run once, one question at a time, because Ragas's built-in parallel runner stalled on my machine.
 
 | Metric | With retrieval | Without retrieval |
 |---|---|---|
