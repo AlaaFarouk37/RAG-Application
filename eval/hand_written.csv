@@ -1,0 +1,4 @@
+id,question,reference_answer,type,book_id,chapter,source_pages,evidence,origin,split,has_reference,generator_model,synthesizer
+hw-001,Why do organizations use information systems?,Organizations use information systems to improve efficiency and decision-making.,explain,,Chapter 1,,,hand_written,dev,true,,
+hw-002,What is the purpose of a database management system?,It stores structures and manages data for reliable access.,lookup,,Chapter 3,,,hand_written,dev,true,,
+hw-003,How does cloud computing change infrastructure management?,It shifts infrastructure to provider-managed scalable resources.,explain,,Chapter 7,,,hand_written,heldout,true,,

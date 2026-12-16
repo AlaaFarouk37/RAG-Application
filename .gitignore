@@ -1,0 +1,12 @@
+books/
+!books/
+books/*
+!books/.gitkeep
+chroma_db/
+eval/data/
+.env
+__pycache__/
+.venv/
+.eval-venv/
+.pytest_cache/
+*.pyc
